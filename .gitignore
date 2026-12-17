@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.joblib
+*.pkl
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+data/original/*
+!data/original/.gitkeep
+
+data/procesada/*
+!data/procesada/.gitkeep
